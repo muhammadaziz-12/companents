@@ -1,0 +1,9 @@
+.buyBtn {
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 28px;
+  font-size: 16px;
+  cursor: pointer;
+}

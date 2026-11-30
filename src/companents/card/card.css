@@ -1,0 +1,25 @@
+.card {
+  width: 210px;
+  background-color: #ffffff;
+  border: 2px solid gray;
+  border-radius: 14px;
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.img {
+  font-size: 64px;
+  margin-bottom: 12px;
+}
+
+.nomi {
+  font-size: 20px;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.narx {
+  font-size: 18px;
+  color: gray;
+  margin-bottom: 14px;
+}
